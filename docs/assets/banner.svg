@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Kuota Wisuda</title>
+  <desc id="desc">Kelola kuota peserta wisuda per gelombang dan program studi</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D4F63"/>
+      <stop offset="0.5" stop-color="#126C86"/>
+      <stop offset="1" stop-color="#1687A7"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1280" height="320" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2">
+      <circle cx="1240" cy="20" r="120"/>
+      <circle cx="1240" cy="20" r="200"/>
+      <circle cx="1240" cy="20" r="280"/>
+      <circle cx="1240" cy="20" r="360"/>
+    </g>
+  </g>
+
+  <!-- Topi wisuda -->
+  <g transform="translate(72 78)">
+    <path d="M38 84v36c0 14 22 24 46 24s46-10 46-24V84L84 106Z" fill="#CFE9F0"/>
+    <path d="M84 14 168 56 84 98 0 56Z" fill="#FFFFFF"/>
+    <path d="M84 56 152 78v36" fill="none" stroke="#FFC857" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="84" cy="56" r="6" fill="#FFC857"/>
+    <path d="M152 112l9 32h-18Z" fill="#FFC857" stroke="#FFC857" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Judul -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" fill="#FFFFFF">
+    <text x="290" y="152" font-size="76" font-weight="700" letter-spacing="-1">Kuota Wisuda</text>
+    <text x="294" y="202" font-size="26" fill-opacity="0.88">Kelola kuota peserta wisuda</text>
+    <text x="294" y="238" font-size="26" fill-opacity="0.88">per gelombang dan program studi</text>
+  </g>
+
+  <!-- Ornamen: alokasi kuota per prodi -->
+  <g transform="translate(868 72)">
+    <rect width="340" height="176" rx="18" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <g fill="#FFFFFF" fill-opacity="0.18">
+      <rect x="64" y="32" width="244" height="16" rx="8"/>
+      <rect x="64" y="64" width="244" height="16" rx="8"/>
+      <rect x="64" y="96" width="244" height="16" rx="8"/>
+      <rect x="64" y="128" width="244" height="16" rx="8"/>
+    </g>
+    <rect x="64" y="32" width="196" height="16" rx="8" fill="#FFC857"/>
+    <rect x="64" y="64" width="142" height="16" rx="8" fill="#FFFFFF"/>
+    <rect x="64" y="96" width="112" height="16" rx="8" fill="#9ADBE8"/>
+    <rect x="64" y="128" width="62" height="16" rx="8" fill="#5CC0D6"/>
+    <g>
+      <circle cx="40" cy="40" r="8" fill="#FFC857"/>
+      <circle cx="40" cy="72" r="8" fill="#FFFFFF"/>
+      <circle cx="40" cy="104" r="8" fill="#9ADBE8"/>
+      <circle cx="40" cy="136" r="8" fill="#5CC0D6"/>
+    </g>
+  </g>
+</svg>
